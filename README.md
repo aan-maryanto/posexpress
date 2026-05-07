@@ -158,7 +158,7 @@ Project ini menggunakan lisensi MIT. Lihat file LICENSE untuk detail lebih lanju
 ## Kontak
 
 - **Pembuat**: Aan Maryanto
-- **Email**: aan.maryanto@example.com
+- **Email**: aanmaryanto.dev@gmail.com
 - **GitHub**: https://github.com/aan-maryanto
 
 ---
