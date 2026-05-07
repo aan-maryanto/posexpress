@@ -1,0 +1,22 @@
+### LOGIN
+POST http://localhost:3000/auth/login
+Content-Type: application/json  
+
+{
+    "username": "admin",
+    "password": "password"
+}
+
+
+### LOGOUT
+GET http://localhost:3000/auth/logout
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJhZG1pbkBwb3MuY28uaWQiLCJsb2dpbklkIjozLCJpYXQiOjE3NzgxNDYzMzcsImV4cCI6MTc3ODE0OTkzN30.q9aWcIf0bHDatpGMQO4dPuboSmcSTbRO46AUOIfVkrA
+
+### GET ALL PRODUCTS
+GET http://localhost:3000/master/products
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJhZG1pbkBwb3MuY28uaWQiLCJsb2dpbklkIjo0LCJpYXQiOjE3NzgxNTQyNDksImV4cCI6MTc3ODE1Nzg0OX0.a5RAkk08KvMeVLmwA-hGn-q_60mq5OYwIeUdGaQVf2Y
+
+### GET CATEGORIES
+GET http://localhost:3000/master/categories
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJhZG1pbkBwb3MuY28uaWQiLCJsb2dpbklkIjo0LCJpYXQiOjE3NzgxNTQyNDksImV4cCI6MTc3ODE1Nzg0OX0.a5RAkk08KvMeVLmwA-hGn-q_60mq5OYwIeUdGaQVf2Y
+
